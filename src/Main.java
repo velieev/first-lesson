@@ -1,13 +1,31 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+public class Main{
+    public static void main(String[] args) {
+        Student student1 = new Student("Ali", 101, 75);
+        Student student2 = new Student("Sara", 102, 45);
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+        System.out.println("Student 1:");
+        student1.displayInfo();
+        System.out.println();
+
+        System.out.println("Student 2:");
+        student2.displayInfo();
+        System.out.println();
+
+        System.out.println("After updating Sara's grade:");
+        student2.updateGrade(65);
+        System.out.println("Grade: 65");
+        System.out.println();
+
+        if (student1.isPassed()) {
+            System.out.println("Ali: Passed");
+        } else {
+            System.out.println("Ali: Failed");
+        }
+
+        if (student2.isPassed()) {
+            System.out.println("Sara: Passed");
+        } else {
+            System.out.println("Sara: Failed");
+        }
     }
 }
